@@ -217,21 +217,6 @@
         margin: 0;
         white-space: pre-line;
       }
-      .status {
-        color: var(--muted);
-      }
-      .preview {
-        background: color-mix(in oklab, var(--accent) 6%, var(--bg));
-        border: 1px dashed var(--accent);
-        border-radius: 1.25rem;
-        padding: 1.5rem;
-        margin-bottom: 3rem;
-      }
-      .preview + .release {
-        margin-top: 0;
-        padding-top: 0;
-        border-top: 0;
-      }
       footer {
         color: var(--muted);
         border-top: 1px solid var(--border);
@@ -256,8 +241,211 @@
     </header>
 
     <main class="wrap">
-      <div id="releases" aria-live="polite">
-        <p class="status" id="status">Loading release notes…</p>
+      <div id="releases">
+        <!-- releases:start -->
+        <article class="release" id="build-261209001">
+          <div class="release-head">
+            <h2><a href="#build-261209001">Lifeflow 1.0.0</a></h2>
+            <span class="chip">Latest</span>
+            <span class="meta">Build 261209001 · 9 December 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>The request to allow alarms and reminders is simpler: one sentence and a picture of the switch to turn on. It stays open while you're in Android's settings and tells you when you're all set. If you choose "Not now", it asks again a few times, a few days apart.</li>
+            </ul>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>The focus timer now switches to your default timer right away when you change it in Settings or on another device, instead of only after the app is reopened.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261208003">
+          <div class="release-head">
+            <h2><a href="#build-261208003">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261208003 · 8 December 2026</span>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>The focus timer now switches to your default timer right away when you change it in Settings or on another device, instead of only after the app is reopened.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261208001">
+          <div class="release-head">
+            <h2><a href="#build-261208001">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261208001 · 8 December 2026</span>
+          </div>
+          <div class="group new">
+            <h3>New</h3>
+            <ul>
+              <li>On first launch Lifeflow asks which language to use, with your device's language already picked, and switches as you tap one.</li>
+            </ul>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>Desktop updates on Linux install again on Fedora, Debian 12 and newer, and Ubuntu 24.04 and newer, and when an update can't install, Lifeflow now says why.</li>
+              <li>A window that opens by itself, like the language question, closes with Escape and works with the keyboard right away.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261127002">
+          <div class="release-head">
+            <h2><a href="#build-261127002">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261127002 · 5 December 2026</span>
+          </div>
+          <div class="group new">
+            <h3>New</h3>
+            <ul>
+              <li>Lifeflow now speaks Thai, Vietnamese, Simplified Chinese, Spanish and French, and starts in your phone's language. It also follows your region's first day of the week and 12- or 24-hour clock, which you can change yourself.</li>
+              <li>Keep expenses in any currency: totals convert at today's rates, or at rates you set yourself.</li>
+              <li>Tasks opens on a new All view that shows every task at once, grouped by when it is due.</li>
+              <li>Deleting now asks first: tap Delete, then tap again to confirm, so nothing goes by accident.</li>
+            </ul>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>Tasks, events, notes and board cards are simpler, with no Work or Personal label to pick, and the Focus page and Today's focus card keep to the timer instead of suggesting a task.</li>
+              <li>Pages slide in and out smoothly, and options a switch turns on slide open instead of popping in.</li>
+              <li>Long habit names show in full, the Tasks view switch shows each count as a tile that fits small phones, and Settings has a page of its own whose controls fit narrow screens.</li>
+            </ul>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>The focus timer stays in step between your phone and computer, with the same session lengths on both.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261124001">
+          <div class="release-head">
+            <h2><a href="#build-261124001">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261124001 · 24 November 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>Public holiday alerts now play a sound by default. You can turn it off in Settings under Holiday alerts.</li>
+              <li>When connecting Google Drive fails, Settings now explains why more clearly and lets you copy the details.</li>
+            </ul>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>Notifications show the Lifeflow icon again, and the sound you picked for alerts plays again.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261121004">
+          <div class="release-head">
+            <h2><a href="#build-261121004">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261121004 · 21 November 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>Today no longer shows an empty Up next section when nothing is coming up.</li>
+            </ul>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>The app asks for permission to send notifications again, so reminders, timer alerts and other notifications arrive as they should.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261121003">
+          <div class="release-head">
+            <h2><a href="#build-261121003">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261121003 · 21 November 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>Settings now shows the build number beside the version, so you can tell exactly which update you have.</li>
+              <li>Sections in Settings slide smoothly open and shut, and an opened section stays in view.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261121002">
+          <div class="release-head">
+            <h2><a href="#build-261121002">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261121002 · 21 November 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>When you first open the app, it now offers to turn on "Alarms &amp; reminders", so your reminders, habits and focus alerts arrive right on time.</li>
+            </ul>
+          </div>
+          <div class="group fixed">
+            <h3>Fixed</h3>
+            <ul>
+              <li>The app now asks for permission to show notifications when it is installed from Google Play, even after restoring a backup.</li>
+              <li>If signing in to Google for backups fails after you pick your account, the app now tells you why instead of doing nothing.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261121001">
+          <div class="release-head">
+            <h2><a href="#build-261121001">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261121001 · 21 November 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>The add button on phones is a little smaller, so it covers less of the page.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261120002">
+          <div class="release-head">
+            <h2><a href="#build-261120002">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261120002 · 20 November 2026</span>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>The app is now smaller, so it downloads and installs faster.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="release" id="build-261120001">
+          <div class="release-head">
+            <h2><a href="#build-261120001">Lifeflow 1.0.0</a></h2>
+            <span class="meta">Build 261120001 · 20 November 2026</span>
+          </div>
+          <div class="group new">
+            <h3>New</h3>
+            <ul>
+              <li>Tasks and events with "Remind me" turned on now alert you: a task at its date and time, an event when it starts. Tapping the alert opens the task or the event's day.</li>
+            </ul>
+          </div>
+          <div class="group improved">
+            <h3>Improved</h3>
+            <ul>
+              <li>"What's new" in Settings now lists the changes of an update under New, Improved and Fixed.</li>
+              <li>On a board, the pointer turns into a grabbing hand only while you are moving the columns.</li>
+              <li>On wide screens, Tasks shows a single add button at the top of the page.</li>
+            </ul>
+          </div>
+        </article>
+        <!-- releases:end -->
       </div>
 
       <footer>
@@ -266,186 +454,5 @@
         <a href="../privacy/">Privacy Policy</a> · <a href="../terms-of-use/">Terms of Use</a>
       </footer>
     </main>
-
-    <script>
-      ;(function () {
-        var REPO = 'BongSal/lifeflow-releases'
-        var root = document.getElementById('releases')
-        var status = document.getElementById('status')
-
-        // The notes' layout: sections headed New, Improved and Fixed, each a list of "- "
-        // points; anything else shows as paragraphs. Parsed the same way as parseReleaseNotes
-        // in the app (src/lib/releaseNotes.ts); keep the two alike.
-        var HEADINGS = { new: 'New', improved: 'Improved', fixed: 'Fixed' }
-        function parse(notes) {
-          var blocks = []
-          var open = null
-          notes.split(/\r?\n/).forEach(function (raw) {
-            var line = raw.trim()
-            if (!line) {
-              if (open && open.type === 'text') open = null
-              return
-            }
-            var key = line.replace(/:$/, '').toLowerCase()
-            if (Object.prototype.hasOwnProperty.call(HEADINGS, key)) {
-              open = { type: 'list', kind: key, points: [] }
-              blocks.push(open)
-              return
-            }
-            var point = /^[-*•]\s+(.*)$/.exec(line)
-            if (point) {
-              if (!open || open.type !== 'list') {
-                open = { type: 'list', points: [] }
-                blocks.push(open)
-              }
-              open.points.push(point[1])
-              return
-            }
-            if (open && open.type === 'text') open.text += '\n' + line
-            else {
-              open = { type: 'text', text: line }
-              blocks.push(open)
-            }
-          })
-          return blocks.filter(function (b) {
-            return b.type === 'text' || b.points.length > 0
-          })
-        }
-
-        function el(tag, className, text) {
-          var node = document.createElement(tag)
-          if (className) node.className = className
-          if (text != null) node.textContent = text
-          return node
-        }
-
-        function longDate(value) {
-          var date = new Date(value)
-          if (isNaN(date)) return ''
-          return date.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })
-        }
-
-        // One release: { build, version, date, notes }, with an optional chip ("Latest").
-        function render(release, chip) {
-          var article = el('article', 'release')
-          article.id = 'build-' + release.build
-          var head = el('div', 'release-head')
-          var h2 = el('h2')
-          var link = el('a', null, 'Lifeflow ' + release.version)
-          link.href = '#' + article.id
-          h2.appendChild(link)
-          head.appendChild(h2)
-          if (chip) head.appendChild(el('span', 'chip', chip))
-          var meta = ['Build ' + release.build]
-          if (release.date) meta.push(release.date)
-          head.appendChild(el('span', 'meta', meta.join(' · ')))
-          article.appendChild(head)
-
-          var blocks = parse(release.notes)
-          if (!blocks.length) blocks = [{ type: 'text', text: 'Small improvements and fixes.' }]
-          blocks.forEach(function (block) {
-            var group = el('div', 'group' + (block.kind ? ' ' + block.kind : ''))
-            if (block.type === 'text') group.appendChild(el('p', null, block.text))
-            else {
-              if (block.kind) group.appendChild(el('h3', null, HEADINGS[block.kind]))
-              var ul = el('ul')
-              block.points.forEach(function (point) {
-                ul.appendChild(el('li', null, point))
-              })
-              group.appendChild(ul)
-            }
-            article.appendChild(group)
-          })
-          return article
-        }
-
-        function fail() {
-          status.textContent = ''
-          status.appendChild(document.createTextNode("Couldn't load the release notes. See them on "))
-          var a = el('a', null, 'GitHub')
-          a.href = 'https://github.com/' + REPO + '/releases'
-          status.appendChild(a)
-          status.appendChild(document.createTextNode('.'))
-        }
-
-        // ?preview=<versionCode>: a note saved by /generate-release-note and not released yet,
-        // read from <versionCode>.md beside this page.
-        var previewCode = /^\d+$/.test(new URLSearchParams(location.search).get('preview') || '')
-          ? new URLSearchParams(location.search).get('preview')
-          : null
-        var preview = previewCode
-          ? fetch(previewCode + '.md', { cache: 'no-store' })
-              .then(function (r) {
-                return r.ok ? r.text() : Promise.reject(r.status)
-              })
-              .then(function (text) {
-                var front = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?/.exec(text)
-                var field = function (name) {
-                  var m = front && new RegExp('^' + name + ':\\s*(.+)$', 'm').exec(front[1])
-                  return m ? m[1].trim() : ''
-                }
-                return {
-                  build: field('versionCode') || previewCode,
-                  version: field('versionName') || '',
-                  date: field('date') ? longDate(field('date') + 'T12:00:00') : '',
-                  notes: front ? text.slice(front[0].length) : text,
-                }
-              })
-              .catch(function () {
-                return null
-              })
-          : Promise.resolve(null)
-
-        var published = fetch(
-          'https://api.github.com/repos/' + REPO + '/releases?per_page=100',
-          { headers: { Accept: 'application/vnd.github+json' } },
-        )
-          .then(function (r) {
-            return r.ok ? r.json() : Promise.reject(r.status)
-          })
-          .then(function (list) {
-            return list
-              .filter(function (r) {
-                return !r.draft && !r.prerelease && /^build-\d+$/.test(r.tag_name || '')
-              })
-              .map(function (r) {
-                var build = Number(r.tag_name.slice(6))
-                return {
-                  build: build,
-                  version: (r.name || '').replace(/^(Jivit|Lifeflow)\s+/i, '').trim() || String(build),
-                  date: longDate(r.published_at),
-                  notes: (r.body || '').trim(),
-                }
-              })
-              .sort(function (a, b) {
-                return b.build - a.build
-              })
-          })
-
-        Promise.all([preview, published.catch(function () { return null })]).then(function (res) {
-          var draft = res[0]
-          var releases = res[1]
-          if (draft) {
-            var box = el('div', 'preview')
-            box.appendChild(render(draft, 'Not released yet'))
-            root.insertBefore(box, status)
-          }
-          if (!releases) return fail()
-          status.remove()
-          if (!releases.length && !draft) {
-            root.appendChild(el('p', 'status', 'No releases yet.'))
-            return
-          }
-          releases.forEach(function (release, i) {
-            root.appendChild(render(release, i === 0 ? 'Latest' : null))
-          })
-          // The page was opened at #build-<N>: scroll there now that it exists.
-          if (location.hash) {
-            var target = document.getElementById(location.hash.slice(1))
-            if (target) target.scrollIntoView()
-          }
-        })
-      })()
-    </script>
   </body>
 </html>
