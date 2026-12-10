@@ -1,52 +1,52 @@
 {
-  "version": "1.0.0+261208001",
-  "build": 261208001,
-  "notes": "Fixed\n- Say why an rpm update failed to install",
-  "pub_date": "2026-12-08T03:51:33Z",
+  "version": "1.0.0+261210002",
+  "build": 261210002,
+  "notes": "Small improvements and fixes.",
+  "pub_date": "2026-12-10T03:54:20Z",
   "platforms": {
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEVEYzd5TzEyYVJWZS9GcHdZVFdLTXpPOG9YVDNWNU1XL0pkMFJFMEhjTkxhY0haRWtjNlhXUHJJc2JCallIK252anc5My80ekVmZ2tJY2t5SWV2a3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczMDU5CWZpbGU6TGlmZWZsb3ctMS4wLjAtMS54ODZfNjQucnBtCXZlcnNpb246MS4wLjAKUFVLeUI3T2x2WHJxQTkwdGRCMWR3RGcyK2FFMWNrbUQzcWhaeng3SmVNMFMzWFBEYytRckR6RVlpNGdDdVhwUy9wTk9MVmNBalFRZG1ZWmFocEgyRFE9PQo=",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow-1.0.0-1.x86_64.rpm"
+    },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZERDMmlxNUtTQmt1UmYzNDhFMHlXYkN2NU93SmQra1huYTZ3ZGFPOTJ0UHFLdC9MZ1JjQzVDUXM1QS9xaHYvTmZXUHdWbzc2NlplSEhDNUtiQXVzMEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxNzE4CWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkphdE9SSFUrZlpQbkhTUkpjNVhhZ3VxT1V3NmJLMGhkQmJJTWR1T0JyZTg5ZTVyMEI5bmF3RTQrdWRQSjNkdUg1dGJZS2cyaHJiQytWMXY1UmpEQkR3PT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEdsZDlLaXp0MnU2c2h4VWVEU0VnNGh0NFp3YytOZDZkRHZwTkpFdWFjdEJYR3A4c01yOWw0azlldnVSc2dlMGNBamNXQlhEaFdGV0s1NlhGekpFQVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0NzE3CWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wClZkUmpvQzA1YmFLN2gyQThDaDR2SUZSVFlySS9BVWlXSWpMeVdqVnYzYUl2bSt1MlVkNVdyRkpDOHQxd3F5S3RBMm45L3FVa0FYdTRVTnhuQlBXbkFRPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_aarch64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZERDMmlxNUtTQmt1UmYzNDhFMHlXYkN2NU93SmQra1huYTZ3ZGFPOTJ0UHFLdC9MZ1JjQzVDUXM1QS9xaHYvTmZXUHdWbzc2NlplSEhDNUtiQXVzMEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxNzE4CWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkphdE9SSFUrZlpQbkhTUkpjNVhhZ3VxT1V3NmJLMGhkQmJJTWR1T0JyZTg5ZTVyMEI5bmF3RTQrdWRQSjNkdUg1dGJZS2cyaHJiQytWMXY1UmpEQkR3PT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_aarch64.app.tar.gz"
-    },
-    "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEd0cy9hSi9YQXY1bEdPTnV4QUxkNy9KMTVKWnoyOG5obGFlYzFPT0VpNkF5dUpGTCtrMkNDcTY3bkxiUVNvS0ovbXI5U0xHeWlwTWJZbnQ3TjJSOWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxNjgyCWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkl4cWVWaGFCcFRMTzNGMHgxbnBaLy9Yd0pjMEZmcHIvSC80RS9VeDBDN1Z2N0pTamZoc2VhUjRZU1kxVkpNMTBWaS9mOUJ6c2F3aTVob0lmbGlKcUFRPT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_x64.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEd0cy9hSi9YQXY1bEdPTnV4QUxkNy9KMTVKWnoyOG5obGFlYzFPT0VpNkF5dUpGTCtrMkNDcTY3bkxiUVNvS0ovbXI5U0xHeWlwTWJZbnQ3TjJSOWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxNjgyCWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkl4cWVWaGFCcFRMTzNGMHgxbnBaLy9Yd0pjMEZmcHIvSC80RS9VeDBDN1Z2N0pTamZoc2VhUjRZU1kxVkpNMTBWaS9mOUJ6c2F3aTVob0lmbGlKcUFRPT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEdsZDlLaXp0MnU2c2h4VWVEU0VnNGh0NFp3YytOZDZkRHZwTkpFdWFjdEJYR3A4c01yOWw0azlldnVSc2dlMGNBamNXQlhEaFdGV0s1NlhGekpFQVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0NzE3CWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wClZkUmpvQzA1YmFLN2gyQThDaDR2SUZSVFlySS9BVWlXSWpMeVdqVnYzYUl2bSt1MlVkNVdyRkpDOHQxd3F5S3RBMm45L3FVa0FYdTRVTnhuQlBXbkFRPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_aarch64.app.tar.gz"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEhiWEczTHJhRGZnVTF2MXVXWXkveFpWam9DSUU0ZWhuSlZnaFR3UlcwVjA3M2ZDajgwc3dGZ01vaUNJelRjU2V3N3RvTEVNeDRraU92cXdNd3RlTXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODI3CWZpbGU6TGlmZWZsb3dfMS4wLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjAuMApFeENkS29WQjRER0lDM0d3ZVZTWVJwV2tyU3hRSVc1RHR3TXJEUWY5TkNiZGJoVEdOWjJCSGlyL0NURjI4cXQ1aDdmd0VML2ZIOXZKaW9nMktJNndEZz09Cg==",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZE9yMFpuaVVranJrRm85allDMk13cDZzVGFvMUU5c1JMT1JaK01jM3JUVEtLOTVoRGhRM1JZNmQ0eExMMUpIcHFHeGNBUmlzckpzWEwwV0dUejRrZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczMDU5CWZpbGU6TGlmZWZsb3dfMS4wLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjAuMApxN2UyS2JUNEhLcFNzdE82b2FaQ2lrSnlJNjgyeHBPK2EvRVJDUGlseDhrRVlFZk4rMHpscGIyNllEclNNZy9tSkRUTHAySDYyWGx6bjFKVndXL2dCQT09Cg==",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_amd64.AppImage"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEhiWEczTHJhRGZnVTF2MXVXWXkveFpWam9DSUU0ZWhuSlZnaFR3UlcwVjA3M2ZDajgwc3dGZ01vaUNJelRjU2V3N3RvTEVNeDRraU92cXdNd3RlTXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODI3CWZpbGU6TGlmZWZsb3dfMS4wLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjAuMApFeENkS29WQjRER0lDM0d3ZVZTWVJwV2tyU3hRSVc1RHR3TXJEUWY5TkNiZGJoVEdOWjJCSGlyL0NURjI4cXQ1aDdmd0VML2ZIOXZKaW9nMktJNndEZz09Cg==",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZE9yMFpuaVVranJrRm85allDMk13cDZzVGFvMUU5c1JMT1JaK01jM3JUVEtLOTVoRGhRM1JZNmQ0eExMMUpIcHFHeGNBUmlzckpzWEwwV0dUejRrZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczMDU5CWZpbGU6TGlmZWZsb3dfMS4wLjBfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjoxLjAuMApxN2UyS2JUNEhLcFNzdE82b2FaQ2lrSnlJNjgyeHBPK2EvRVJDUGlseDhrRVlFZk4rMHpscGIyNllEclNNZy9tSkRUTHAySDYyWGx6bjFKVndXL2dCQT09Cg==",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZE9GTDd0TGZNOFRheDhMSjJDQ1NFMDBGbFJuZ0xJci9ydHNrcHluT2VidUdWRXVZcjYyUTFmVHErR3VMRnJSdkNvSWtzbTQxK1paS0d4WVVzQ0VURGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODI3CWZpbGU6TGlmZWZsb3dfMS4wLjBfYW1kNjQuZGViCXZlcnNpb246MS4wLjAKOWVxaHRVdFN5alV4bWJZMTVOV1JmL3JvaGtneGs2VExzamdOKyswVkVlaG9xZisrMnZ0V05DVWtmTng0RDVONUdORU4wL2ZOa1BoeG1SQnVuS0FkRGc9PQo=",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_amd64.deb"
-    },
-    "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZExKMzAzcS9pN0I1QTRvOGN5b0o4N0N0UHRIQ0NsK2VUcVdNWWx3d0VSVFN3WFg0NlVrUWZmeHRYOHhpenQ1RktkWWVPT0JURG5vM2hSbGJCRk8rdGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODI3CWZpbGU6TGlmZWZsb3ctMS4wLjAtMS54ODZfNjQucnBtCXZlcnNpb246MS4wLjAKOGg3cDNzWHpWWERtMllrR2NIdnZFSE02YU80M1NOMGw5NjR5WTBSaFZqYkpaZ2xlb3dwbFh2V2xkNmtwekJEVmtZekhaeHJ1TVYxbFJoTFl1UzhWQ3c9PQo=",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow-1.0.0-1.x86_64.rpm"
-    },
-    "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZFAxUmRlR2UzYUR5RDBpQWZUeTVEUGVCazRxN21rMHg0SXA1ckRIdDZ1a0tCM0dPVFN5dFdCT1M4ZkpJSm0xbi9xR0FFRjZJRmNDeFo5dkhPSjVEYndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODY2CWZpbGU6TGlmZWZsb3dfMS4wLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4wCkhKbzFxekwrczZRallZMDdDQlNXWUs1bElqVWt2eFcyVFpOTWJaNWdDdHJ5SWVEbUtCdWxyWTg2amwwTHZRZzVQSFIzYWh1NEtNV3BMeElJUTIxSkJRPT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEt3UFFTUDlDU0lLL1plQy95eWFkMlVYbHhrc0NzWGJhc0l6L2YvcXBUcDJGRFF2Z1lBV3kxRUFQQW41SEN6VzNyUWRvRGpiRTJ3QktMbDJFQmU4Y1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODczMDU5CWZpbGU6TGlmZWZsb3dfMS4wLjBfYW1kNjQuZGViCXZlcnNpb246MS4wLjAKZ1FtWGN1SHJLN3NPOWF0UTUzdW1pWUExRTdWYk9YNHAxdXU1K2ZQUXkxNzc1Q1pObVo2TTNpZkcveHZDcmRJK3g3QzdQYkd4bjVzYXZzZ25XR2pnRHc9PQo=",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_amd64.deb"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEdqeEFIWTU0K2ZHUTVYV2dndk54TE16OVBtZ2NFLzJZbUJUYk95azhSM0s4NlFkRkZKSEJXMEQ1M2dXWkpraEs0VlA1NW1LenRCanVSRStwMXh1aVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODY2CWZpbGU6TGlmZWZsb3dfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkI0YlFDa2VkVytpY0l3VG8vWDdoYm5RcUtPSE1FbFRjRVl2Tm1meS9wc3lqbmR6S0k4bUhvUFd3NjBMMG9PdHJUdEVyQURtcWtjUnFYUThZZzFHcEJBPT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEczZXpRclJ3bDgrWmxGbVlJYkl4MkhSUmZJanhIU0xkYldHL013eDFPSmY5YTFTczAzRWYzNHZkMTRudjlpWU5pVHBYL0lIN1I5R0loK29rWm1GWWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0ODQ0CWZpbGU6TGlmZWZsb3dfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkdHM3ZNcTBnV1pTbFJCVHJadmdjY0FPbXI4aGx2UmoxWEdqSmk4WnhselFRZGpvNE83L0JSNFpBSGNwd0d2Tm9VQjdWTnV0bUl1U3JNM2dxNjlVRUFRPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEdqeEFIWTU0K2ZHUTVYV2dndk54TE16OVBtZ2NFLzJZbUJUYk95azhSM0s4NlFkRkZKSEJXMEQ1M2dXWkpraEs0VlA1NW1LenRCanVSRStwMXh1aVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxODY2CWZpbGU6TGlmZWZsb3dfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkI0YlFDa2VkVytpY0l3VG8vWDdoYm5RcUtPSE1FbFRjRVl2Tm1meS9wc3lqbmR6S0k4bUhvUFd3NjBMMG9PdHJUdEVyQURtcWtjUnFYUThZZzFHcEJBPT0K",
-      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261208001/Lifeflow_1.0.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEczZXpRclJ3bDgrWmxGbVlJYkl4MkhSUmZJanhIU0xkYldHL013eDFPSmY5YTFTczAzRWYzNHZkMTRudjlpWU5pVHBYL0lIN1I5R0loK29rWm1GWWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0ODQ0CWZpbGU6TGlmZWZsb3dfMS4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wCkdHM3ZNcTBnV1pTbFJCVHJadmdjY0FPbXI4aGx2UmoxWEdqSmk4WnhselFRZGpvNE83L0JSNFpBSGNwd0d2Tm9VQjdWTnV0bUl1U3JNM2dxNjlVRUFRPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_x64-setup.exe"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEVzSVh6bFhjZHJaWTZJc0tNVkpibHorNGQxYnUzbGNvNE8vS3R4dzZ1S0oyMXdOa0pSaFZQRGFwcUthRGNVY0tjTTZCWEFsRlduRFhzV1VURkZ1RmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0NzA1CWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkg3dkdnejNUenZSbkpiMGhGMlRwYjkyREE0aStSc2VLUzFhUzF4VUV0MEFaWmUrUThqSHgwVmpZalNVck1LMlFMVW5JMFB1OHhzbDcwQnVucGFXMkRBPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_x64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZEVzSVh6bFhjZHJaWTZJc0tNVkpibHorNGQxYnUzbGNvNE8vS3R4dzZ1S0oyMXdOa0pSaFZQRGFwcUthRGNVY0tjTTZCWEFsRlduRFhzV1VURkZ1RmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0NzA1CWZpbGU6TGlmZWZsb3cuYXBwLnRhci5negl2ZXJzaW9uOjEuMC4wCkg3dkdnejNUenZSbkpiMGhGMlRwYjkyREE0aStSc2VLUzFhUzF4VUV0MEFaWmUrUThqSHgwVmpZalNVck1LMlFMVW5JMFB1OHhzbDcwQnVucGFXMkRBPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_x64.app.tar.gz"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGtSYzBEZTVvZE1qWU4wOWhZRDJVaE9XOWlYam4wbzBIYXlqV282dzR4ME5XUjQ0djFYU0FTSVJnWkpZcDdvT1FxVnBSVWpyTUMra3pnTUIxeEZIV1hxb0g4dlVuSndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc0ODQ0CWZpbGU6TGlmZWZsb3dfMS4wLjBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4wCnF5cldBL3gwaWUvMkVCSDVpMEZaZUlob2ZoUlNnZ01Vam9Qb0pUdnA1VjhqZUpRODE5Y1laVXRGRE5Qa0Vpb2ZPZXZ2UW1KSFNEeDUyNU1sRW1GU0FRPT0K",
+      "url": "https://github.com/BongSal/lifeflow-releases/releases/download/build-261210002/Lifeflow_1.0.0_x64_en-US.msi"
     }
   }
 }
