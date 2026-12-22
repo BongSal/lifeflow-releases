@@ -504,20 +504,62 @@
 
       footer {
         border-top: 1px solid var(--border);
-        padding: 2rem 0 3rem;
+        padding: 1.5rem 0 2rem;
         color: var(--muted);
         font-size: 0.9rem;
       }
       footer .wrap {
         display: flex;
-        flex-wrap: wrap;
-        gap: 1rem 2rem;
-        justify-content: space-between;
+        flex-direction: column;
+        gap: 1rem;
       }
+      /* Phones: two even columns of full-height tap targets, the copyright line last. */
       footer nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 1rem;
         padding: 0;
-        gap: 1.25rem;
+      }
+      footer nav a {
         display: flex;
+        align-items: center;
+        min-height: 2.75rem;
+        color: inherit;
+        text-decoration: none;
+      }
+      footer nav a:hover {
+        color: var(--fg);
+        text-decoration: underline;
+      }
+      footer .copyright {
+        order: 1;
+        border-top: 1px solid var(--border);
+        padding-top: 1rem;
+      }
+      @media (min-width: 48rem) {
+        footer nav {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: flex-start;
+          gap: 0 1.25rem;
+        }
+      }
+      @media (min-width: 64rem) {
+        footer .wrap {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+          gap: 2rem;
+        }
+        footer nav {
+          justify-content: flex-end;
+        }
+        footer .copyright {
+          order: 0;
+          border-top: 0;
+          padding-top: 0;
+          white-space: nowrap;
+        }
       }
       @media (max-width: 30rem) {
         nav .links a.hide-sm {
@@ -627,7 +669,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11 3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" /></svg>
               </div>
               <h3>Tasks</h3>
-              <p>Add tasks with categories, due dates and repeats, and tick them off as you go.</p>
+              <p>Add tasks with priorities, due dates and repeats, and tick them off as you go.</p>
             </article>
             <article class="card">
               <div class="icon">
@@ -651,7 +693,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1" /><rect x="14" y="3" width="7" height="5" rx="1" /><rect x="14" y="12" width="7" height="9" rx="1" /><rect x="3" y="16" width="7" height="5" rx="1" /></svg>
               </div>
               <h3>Notes and boards</h3>
-              <p>Write notes in Markdown. Organise projects on Kanban boards with drag and drop.</p>
+              <p>Write notes with simple formatting. Organise projects on Kanban boards with drag and drop.</p>
             </article>
             <article class="card">
               <div class="icon">
@@ -665,7 +707,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>
               </div>
               <h3>Expenses</h3>
-              <p>Record spending in USD or riel and see totals by category.</p>
+              <p>Record spending in any currency and see one total, by day, month and category.</p>
             </article>
             <article class="card">
               <div class="icon">
@@ -854,10 +896,11 @@
 
     <footer>
       <div class="wrap">
-        <span>© <span id="year">2026</span> Lifeflow</span>
+        <span class="copyright">© <span id="year">2026</span> Lifeflow</span>
         <nav>
           <a href="https://koeungkosal.site/lifeflow-releases/privacy/">Privacy Policy</a>
           <a href="https://koeungkosal.site/lifeflow-releases/terms-of-use/">Terms of Use</a>
+          <a href="guides/plan-your-day/">Planning guide</a>
           <a href="https://koeungkosal.site/lifeflow-releases/release-notes/">What's new</a>
           <a href="https://github.com/BongSal/lifeflow-releases/releases">Releases</a>
           <a href="https://www.facebook.com/profile.php?id=61597518807173" rel="me noopener">Facebook</a>
