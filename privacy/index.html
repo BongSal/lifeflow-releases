@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Lifeflow Privacy Policy</title>
-    <meta name="description" content="How the Lifeflow app handles your data: kept on your device, with optional backup to your own Google Drive and anonymous usage statistics you can turn off." />
+    <meta name="description" content="How the Lifeflow app handles your data: kept on your device, with optional backup to your own Google Drive and usage statistics sent only if you agree." />
     <link rel="canonical" href="https://koeungkosal.site/lifeflow-releases/privacy/" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta property="og:type" content="article" />
@@ -12,14 +12,14 @@
     <meta property="og:locale" content="en_US" />
     <meta property="og:url" content="https://koeungkosal.site/lifeflow-releases/privacy/" />
     <meta property="og:title" content="Lifeflow Privacy Policy" />
-    <meta property="og:description" content="How the Lifeflow app handles your data: kept on your device, with optional backup to your own Google Drive and anonymous usage statistics you can turn off." />
+    <meta property="og:description" content="How the Lifeflow app handles your data: kept on your device, with optional backup to your own Google Drive and usage statistics sent only if you agree." />
     <meta property="og:image" content="https://koeungkosal.site/lifeflow-releases/og-image.png" />
     <meta property="og:image:width" content="1024" />
     <meta property="og:image:height" content="500" />
     <meta property="og:image:alt" content="Lifeflow: tasks, focus, habits and money, in one quiet app" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Lifeflow Privacy Policy" />
-    <meta name="twitter:description" content="How the Lifeflow app handles your data: kept on your device, with optional backup to your own Google Drive and anonymous usage statistics you can turn off." />
+    <meta name="twitter:description" content="How the Lifeflow app handles your data: kept on your device, with optional backup to your own Google Drive and usage statistics sent only if you agree." />
     <meta name="twitter:image" content="https://koeungkosal.site/lifeflow-releases/og-image.png" />
     <script type="application/ld+json">
       {
@@ -220,7 +220,8 @@
         </nav>
         <div class="title">
           <h1>Privacy <span class="grad">Policy</span></h1>
-          <p class="meta">Effective 15 November 2026</p>
+          <!-- TODO before publishing: set to the day the release that asks for consent goes out. -->
+          <p class="meta">Effective [DATE OF RELEASE]</p>
         </div>
       </div>
     </header>
@@ -231,8 +232,8 @@
         <p>
           <strong>In short:</strong> Lifeflow keeps your data on your device. There is no Lifeflow
           server and no Lifeflow account. If you turn on Google Drive backup, your data goes from
-          your device to your own Google Drive and nowhere else. The app also sends anonymous usage
-          statistics, which you can turn off.
+          your device to your own Google Drive and nowhere else. The app sends usage
+          statistics only if you agree, and you can change your mind at any time.
         </p>
       </div>
 
@@ -285,16 +286,16 @@
         anyone, and no person reads it.
       </p>
 
-      <h2>Anonymous usage statistics</h2>
+      <h2>Usage statistics (only if you agree)</h2>
       <p>
-        To help improve the app, the Android and desktop apps send anonymous usage statistics to
-        Google Analytics. This is on by default. You can turn it off in Settings → Your data → “Share
-        usage statistics”. These are the only things sent:
+        The Android and desktop apps can send usage statistics to Google Analytics, which help
+        decide what to improve. The app asks you first, and sends nothing unless you choose “Share”.
+        The app works the same either way. If you agree, these are the only things sent:
       </p>
       <ul>
         <li>
           the name of each screen you open (for example “tasks” or “board”), but never its content,
-          ids or anything you typed
+          its id or anything you typed
         </li>
         <li>when the app is opened and how long it is on screen</li>
         <li>
@@ -303,15 +304,22 @@
           by the app
         </li>
         <li>
-          a random id made by the app on your device, so that visits from the same install can be
+          a random id made by the app for this install, so that visits from the same install can be
           counted together
         </li>
       </ul>
       <p>
-        No name, email address, Google account, device model or hardware id is sent. Nothing from
-        your tasks, notes or other content is sent. Every request tells Google that the data may not
-        be used for advertising or ad personalisation. Google processes this data under its own
-        <a href="https://policies.google.com/privacy">privacy policy</a>.
+        No name, email address, Google account, device model or hardware id is sent, and nothing from
+        your tasks, notes or other content. The random id doesn't say who you are, but it does link
+        the visits of one install, so the statistics are not fully anonymous. Every request tells
+        Google that the data may not be used for advertising or ad personalisation. As with any
+        internet request, Google's servers see your device's IP address. Google handles this data
+        as described in its <a href="https://policies.google.com/privacy">privacy policy</a>.
+      </p>
+      <p>
+        <strong>Changing your mind:</strong> open Settings → Your data and switch “Share usage
+        statistics” off. Sending stops at once and the app forgets its random id. If you agree again
+        later, it makes a new one.
       </p>
 
       <h2>Public information the app downloads</h2>
@@ -325,7 +333,20 @@
           Public holidays for the countries you follow, from
           <a href="https://date.nager.at">Nager.Date</a>.
         </li>
-        <li>Checks for app updates and update downloads, from GitHub.</li>
+        <li>
+          Exchange rates, used to add up expenses in different currencies, from
+          <a href="https://www.exchangerate-api.com">Exchange Rate API</a> (open.er-api.com).
+        </li>
+        <li>
+          Fuel prices, only when the app detects Cambodia as your country, from a public table that
+          <a href="https://opendevelopmentcambodia.net">Open Development Cambodia</a> keeps on
+          Google Docs.
+        </li>
+        <li>
+          App updates. On Android, Google Play checks for and installs them, and the app reads the
+          release notes from GitHub. On desktop, the app checks for updates and downloads them from
+          GitHub.
+        </li>
       </ul>
 
       <h2>Device permissions</h2>
@@ -337,14 +358,42 @@
         <li>
           <strong>Country:</strong> on Android, the app reads the country of your SIM card or mobile
           network to choose public holidays and the local currency. On other devices it uses your
-          time zone. The country stays on your device. The only place it is sent is the anonymous
-          statistics described above.
-        </li>
-        <li>
-          <strong>Install updates (Android):</strong> lets the app install its own updates after you
-          confirm.
+          time zone. The country stays on your device. It is sent only with the usage
+          statistics described above, if you agreed to them.
         </li>
       </ul>
+
+      <h2>Legal basis, storage and transfer</h2>
+      <ul>
+        <li>
+          <strong>Legal basis:</strong> usage statistics and Google Drive backup rest on your
+          consent, which you can withdraw at any time in Settings. Public information is downloaded
+          because the features you use need it.
+        </li>
+        <li>
+          <strong>How long data is kept:</strong> data on your device stays until you delete it or
+          remove the app. Backups stay in your Drive until you delete them. Google Analytics deletes
+          the individual usage records after the retention period set there, which is at most 14
+          months; totals that no longer refer to any install may be kept longer.
+        </li>
+        <li>
+          <strong>Other countries:</strong> Google and the services listed above may process
+          requests on servers outside your country, including in the United States.
+        </li>
+      </ul>
+
+      <h2>Your rights</h2>
+      <p>
+        Depending on where you live, you may have the right to see, correct, delete or receive a copy
+        of your personal data, to object to its use, to withdraw consent, and to complain to your
+        data protection authority.
+      </p>
+      <p>
+        Everything you write in Lifeflow is already in your hands: you can see, change and delete it
+        in the app, and delete your backups in Google Drive. The developer has no copy. Usage
+        statistics carry no name or address, so the developer usually can't tell which records are
+        yours. To ask about them or have them deleted, use the contact below.
+      </p>
 
       <h2>Children</h2>
       <p>
@@ -360,7 +409,9 @@
 
       <h2>Contact</h2>
       <p>
-        If you have questions about this policy, open an issue at
+        <!-- TODO before publishing: the contact email shown on Google Play. -->
+        For questions about this policy or your data, write to [GOOGLE PLAY CONTACT EMAIL]. For
+        anything that can be public, you can also open an issue at
         <a href="https://github.com/BongSal/lifeflow-releases/issues"
           >github.com/BongSal/lifeflow-releases</a
         >.
